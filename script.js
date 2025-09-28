@@ -156,6 +156,7 @@ const phrases = {
   "im telling the truth": "no cap.",
   "im not lying": "istg, no cap.",
   "what is wrong with you": "bro is tweaking."
+   "hey there": "yo yo",
   // Add more phrases as needed
 };
 
